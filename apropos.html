@@ -2804,7 +2804,7 @@
         const el = document.getElementById(anchorId);
         if (el) {
           const y = el.getBoundingClientRect().top + window.scrollY - 70;
-          window.scrollTo({ top: y, behavior: "smooth" });
+          window.scrollTo({ top: y, behavior: "instant" });
         }
       }
 
