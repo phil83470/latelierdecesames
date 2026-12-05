@@ -103,15 +103,6 @@ nav{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(11,13,26
 .pricing-card.featured{border-color:var(--or);background:linear-gradient(135deg,var(--cosmos),rgba(61,74,138,0.3));}
 .pricing-badge{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--or);color:var(--nuit);font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;padding:0.3rem 1.5rem;border-radius:20px;}
 
-.accordion-item{border:1px solid rgba(201,168,76,0.15);border-radius:12px;margin-bottom:1rem;overflow:hidden;}
-.accordion-header{padding:1.5rem 2rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:var(--cosmos);color:var(--texte-clair);font-weight:500;transition:background 0.3s;}
-.accordion-header:hover{background:rgba(201,168,76,0.08);}
-.accordion-arrow{color:var(--or);transition:transform 0.3s;font-size:0.9rem;}
-.accordion-item.open .accordion-arrow{transform:rotate(180deg);}
-.accordion-body{max-height:0;overflow:hidden;transition:max-height 0.4s ease,padding 0.4s ease;background:rgba(20,23,41,0.5);padding:0 2rem;color:var(--texte);font-size:0.95rem;line-height:1.8;}
-.accordion-item.open .accordion-body{max-height:500px;padding:1.5rem 2rem;}
-.mt-3{margin-top:3rem;}
-
 /* --- Footer --- */
 footer{background:#070810;border-top:1px solid rgba(201,168,76,0.15);padding:4rem 2rem 2rem;}
 .footer-grid{max-width:1100px;margin:0 auto 3rem;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;}
@@ -190,22 +181,15 @@ footer{background:#070810;border-top:1px solid rgba(201,168,76,0.15);padding:4re
   <div class="page-hero">
     <span class="page-hero-icon">🌠</span>
     <h1>Accompagnements & Séances</h1>
-    <p>Chaque chemin est unique. Voici comment je peux t'accompagner selon où tu en es.</p>
+    <p>Chaque chemin est unique.</p>
     
     <div style="max-width:750px; margin: 3rem auto 0; text-align:left; background:rgba(61,74,138,0.15); padding:2rem 2.5rem; border-radius:16px; border:1px solid rgba(201,168,76,0.15); border-left:4px solid var(--or);">
       <h3 style="margin-bottom:1.5rem; text-align:center;">Nos domaines d'exploration</h3>
-      <div class="grid-2" style="gap:1rem;">
-        <ul class="icon-list" style="margin:0;">
-          <li style="border-bottom:1px solid rgba(201,168,76,0.05); padding:0.6rem 0;"><span class="icon" style="color:var(--or);">✦</span><div style="color:var(--texte-clair);font-size:1rem;font-weight:400;letter-spacing:0.02em;">Guérison karmique</div></li>
-          <li style="border-bottom:1px solid rgba(201,168,76,0.05); padding:0.6rem 0;"><span class="icon" style="color:var(--or);">✦</span><div style="color:var(--texte-clair);font-size:1rem;font-weight:400;letter-spacing:0.02em;">Développement spirituel</div></li>
-          <li style="border-bottom:none; padding:0.6rem 0;"><span class="icon" style="color:var(--or);">✦</span><div style="color:var(--texte-clair);font-size:1rem;font-weight:400;letter-spacing:0.02em;">Alignement énergétique</div></li>
-        </ul>
-        <ul class="icon-list" style="margin:0;">
-          <li style="border-bottom:1px solid rgba(201,168,76,0.05); padding:0.6rem 0;"><span class="icon" style="color:var(--or);">✦</span><div style="color:var(--texte-clair);font-size:1rem;font-weight:400;letter-spacing:0.02em;">Coaching de vie</div></li>
-          <li style="border-bottom:1px solid rgba(201,168,76,0.05); padding:0.6rem 0;"><span class="icon" style="color:var(--or);">✦</span><div style="color:var(--texte-clair);font-size:1rem;font-weight:400;letter-spacing:0.02em;">Thérapie de couple</div></li>
-          <li style="border-bottom:none; padding:0.6rem 0;"><span class="icon" style="color:var(--or);">✦</span><div style="color:var(--texte-clair);font-size:1rem;font-weight:400;letter-spacing:0.02em;">Accompagnement individuel</div></li>
-        </ul>
-      </div>
+      <ul class="icon-list" style="margin:0 auto; width:fit-content; max-width:100%;">
+        <li style="border-bottom:1px solid rgba(201,168,76,0.05); padding:0.6rem 0;"><span class="icon" style="color:var(--or);">✦</span><div style="color:var(--texte-clair);font-size:1rem;font-weight:400;letter-spacing:0.02em;">Thérapie de couple / individuelle</div></li>
+        <li style="border-bottom:1px solid rgba(201,168,76,0.05); padding:0.6rem 0;"><span class="icon" style="color:var(--or);">✦</span><div style="color:var(--texte-clair);font-size:1rem;font-weight:400;letter-spacing:0.02em;">Thérapie jeune adulte / adolescent</div></li>
+        <li style="border-bottom:none; padding:0.6rem 0;"><span class="icon" style="color:var(--or);">✦</span><div style="color:var(--texte-clair);font-size:1rem;font-weight:400;letter-spacing:0.02em;">Guidance avec Oracles...</div></li>
+      </ul>
     </div>
   </div>
 
@@ -218,7 +202,7 @@ footer{background:#070810;border-top:1px solid rgba(201,168,76,0.15);padding:4re
         <p class="section-subtitle">Toutes les séances se déroulent à distance, par téléphone ou en visioconférence, depuis où que vous soyez.</p>
       </div>
       
-      <div class="pricing-card featured" style="max-width:800px; margin:2rem auto 4rem; padding:3rem; border:2px solid var(--or); box-shadow:0 0 30px rgba(201,168,76,0.15);">
+      <div class="pricing-card featured" style="max-width:800px; margin:2rem auto 0; padding:3rem; border:2px solid var(--or); box-shadow:0 0 30px rgba(201,168,76,0.15);">
         <span class="pricing-badge" style="font-size:0.9rem; padding:0.4rem 2rem;">✦ Forfaits &amp; Séances à distance ✦</span>
         <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; color:var(--texte-clair); line-height:1.6; margin-bottom:1.5rem; text-align:center;">
           « Des formules claires adaptées à votre besoin du moment. »
@@ -231,54 +215,6 @@ footer{background:#070810;border-top:1px solid rgba(201,168,76,0.15);padding:4re
         <div style="margin-top:2.5rem; text-align:center; display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
           <a href="tarifs.html" class="btn-primary">Voir les tarifs détaillés</a>
           <a href="contact.html" class="btn-primary">Me contacter pour réserver</a>
-        </div>
-      </div>
-
-      <div class="section-header mt-3">
-        <span class="section-label">Questions fréquentes</span>
-        <h2 class="section-title">FAQ</h2>
-        <div class="divider"></div>
-      </div>
-      
-      <div style="max-width:800px;margin:0 auto;">
-        <div class="accordion-item" id="acc1">
-          <div class="accordion-header" onclick="toggleAccordion('acc1')">
-            <span>Comment se déroule une séance ?</span>
-            <span class="accordion-arrow">▼</span>
-          </div>
-          <div class="accordion-body">
-            Chaque séance commence par un temps d'accueil où tu partages ce qui est présent pour toi. Nous explorons ensemble ce qui ressort — par la parole, l'écriture, des exercices ou de la méditation. La séance dure 1h et se termine avec un temps de clôture.
-          </div>
-        </div>
-        
-        <div class="accordion-item" id="acc2">
-          <div class="accordion-header" onclick="toggleAccordion('acc2')">
-            <span>Faut-il avoir déjà une pratique spirituelle ?</span>
-            <span class="accordion-arrow">▼</span>
-          </div>
-          <div class="accordion-body">
-            Absolument pas. Que tu sois complètement débutant ou avancé sur ton chemin, l'accompagnement s'adapte à toi. Le seul prérequis est une curiosité sincère et l'envie d'aller vers l'intérieur.
-          </div>
-        </div>
-        
-        <div class="accordion-item" id="acc3">
-          <div class="accordion-header" onclick="toggleAccordion('acc3')">
-            <span>Est-ce une thérapie ou un soin psychologique ?</span>
-            <span class="accordion-arrow">▼</span>
-          </div>
-          <div class="accordion-body">
-            Non. L'accompagnement spirituel ne remplace en aucun cas un suivi psychologique ou psychiatrique. Si tu traverses une crise, je t'orienterai vers les professionnels de santé appropriés. Les deux approches peuvent très bien se compléter.
-          </div>
-        </div>
-        
-        <div class="accordion-item" id="acc4">
-          <div class="accordion-header" onclick="toggleAccordion('acc4')">
-            <span>Proposez-vous des séances en dehors de la France ?</span>
-            <span class="accordion-arrow">▼</span>
-          </div>
-          <div class="accordion-body">
-            Oui ! Les séances en visioconférence sont accessibles depuis n'importe quel pays francophone. Nous ajustons les horaires en fonction des fuseaux horaires.
-          </div>
         </div>
       </div>
     </div>
@@ -360,12 +296,6 @@ footer{background:#070810;border-top:1px solid rgba(201,168,76,0.15);padding:4re
 
 
 <script>
-  function toggleAccordion(id) {
-    const item = document.getElementById(id);
-    document.querySelectorAll('.accordion-item').forEach(el => { if (el.id !== id) el.classList.remove('open'); });
-    item.classList.toggle('open');
-  }
-
   async function loadVisitorCounter() {
     const counterEl = document.getElementById('visitor-counter');
     if (!counterEl) return;
